@@ -313,9 +313,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   vitesse: 100
   rotation: 100
-  epaule: {fileID: 0}
-  coude: {fileID: 0}
-  poignet: {fileID: 0}
+  epaule: {fileID: 1503363754}
+  coude: {fileID: 113065856}
+  poignet: {fileID: 1349234332}
   vitesseBras: 50
 --- !u!1 &450403021
 GameObject:
